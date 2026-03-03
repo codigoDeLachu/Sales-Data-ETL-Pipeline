@@ -20,7 +20,7 @@ Download the dataset from [UCI Machine Learning Repository](https://archive.ics.
 and place it in `data/raw/online_retail_II.xlsx`. Excel file is too big for GitHub.
 
 ## Project Structure
-
+```
 EcommercePython/
 ├── data/
 │   ├── raw/              # Source Excel files
@@ -34,7 +34,7 @@ EcommercePython/
 ├── tests/                # Unit tests
 ├── run_etl.py            # Main ETL script
 └── requirements.txt
-
+```
 ## Data Pipeline
 
 1. **Extract** - Load data from Excel (2 sheets, ~1M rows)
