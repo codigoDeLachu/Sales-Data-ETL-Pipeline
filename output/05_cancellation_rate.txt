@@ -1,0 +1,20 @@
+ total_invoices | cancelled_invoices | completed_invoices | cancellation_rate_pct 
+----------------+--------------------+--------------------+-----------------------
+          46870 |               7296 |              39574 |                 15.57
+(1 wiersz)
+
+    Country     | total_invoices | cancelled_invoices | cancellation_rate_pct 
+----------------+----------------+--------------------+-----------------------
+ Germany        |           1035 |                282 |                 27.25
+ Switzerland    |            111 |                 26 |                 23.42
+ Portugal       |            106 |                 21 |                 19.81
+ EIRE           |            719 |                133 |                 18.50
+ Australia      |            108 |                 19 |                 17.59
+ Belgium        |            172 |                 29 |                 16.86
+ France         |            712 |                111 |                 15.59
+ United Kingdom |          42738 |               6505 |                 15.22
+ Spain          |            168 |                 24 |                 14.29
+ Sweden         |            114 |                 15 |                 13.16
+ Netherlands    |            228 |                 11 |                  4.82
+(11 wierszy)
+

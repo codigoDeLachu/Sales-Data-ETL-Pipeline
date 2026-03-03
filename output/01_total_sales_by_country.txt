@@ -1,0 +1,47 @@
+       Country        | total_orders | total_items_sold | total_revenue 
+----------------------+--------------+------------------+---------------
+ United Kingdom       |        36233 |          9189735 |   16806564.85
+ EIRE                 |          586 |           336538 |     633284.16
+ Netherlands          |          217 |           384265 |     549773.41
+ Germany              |          753 |           223106 |     383289.00
+ France               |          601 |           270587 |     311486.29
+ Australia            |           89 |           104061 |     167800.01
+ Spain                |          144 |            50007 |      97766.75
+ Switzerland          |           85 |            52613 |      94024.59
+ Sweden               |           99 |            88537 |      86319.14
+ Denmark              |           42 |           237406 |      67422.69
+ Belgium              |          143 |            34357 |      56993.17
+ Portugal             |           85 |            27535 |      47338.27
+ Channel Islands      |           54 |            21395 |      44330.33
+ Japan                |           33 |            31643 |      43023.91
+ Norway               |           39 |            23558 |      38575.36
+ Italy                |           59 |            15235 |      28937.50
+ Finland              |           54 |            14265 |      25180.10
+ Cyprus               |           35 |            10946 |      24484.26
+ Austria              |           40 |            11499 |      20297.01
+ Greece               |           18 |             7716 |      18711.19
+ Hong Kong            |            9 |             7014 |      13666.45
+ Singapore            |            8 |             6987 |      13158.16
+ Israel               |           10 |             5538 |      11328.81
+ Unspecified          |           24 |             6729 |      10927.16
+ United Arab Emirates |           12 |             7316 |      10273.23
+ Poland               |           28 |             5677 |      10214.29
+ USA                  |           16 |             5259 |       7920.01
+ Iceland              |            8 |             2967 |       4921.53
+ Lithuania            |            6 |             2306 |       4892.68
+ Malta                |            7 |             2505 |       4757.34
+ Canada               |            7 |             3656 |       4332.10
+ RSA                  |            3 |             1969 |       3369.03
+ Bahrain              |           10 |             1339 |       3109.79
+ Thailand             |            2 |             2552 |       3070.54
+ Lebanon              |            2 |              458 |       1905.58
+ Brazil               |            2 |              545 |       1411.87
+ Bermuda              |            1 |             2798 |       1253.14
+ European Community   |            3 |              490 |       1159.25
+ Korea                |            2 |              700 |       1118.51
+ Czech Republic       |            2 |              670 |        786.74
+ West Indies          |            1 |              395 |        536.41
+ Saudi Arabia         |            1 |               80 |        145.92
+ Nigeria              |            1 |              102 |        112.57
+(43 wiersze)
+

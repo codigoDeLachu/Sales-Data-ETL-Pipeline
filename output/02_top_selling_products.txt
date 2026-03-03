@@ -1,0 +1,48 @@
+ StockCode |             Description             | total_quantity_sold | total_revenue 
+-----------+-------------------------------------+---------------------+---------------
+ 84077     | WORLD WAR 2 GLIDERS ASSTD DESIGNS   |              106139 |      24445.61
+ 85123A    | WHITE HANGING HEART T-LIGHT HOLDER  |               94142 |     257546.20
+ 23843     | PAPER CRAFT , LITTLE BIRDIE         |               80995 |     168469.60
+ 84879     | ASSORTED COLOUR BIRD ORNAMENT       |               80082 |     129324.49
+ 23166     | MEDIUM CERAMIC TOP STORAGE JAR      |               78033 |      81700.92
+ 85099B    | JUMBO BAG RED RETROSPOT             |               77280 |     145961.83
+ 17003     | BROCADE RING PURSE                  |               70369 |      14766.42
+ 21977     | PACK OF 60 PINK PAISLEY CAKE CASES  |               56061 |      28081.73
+ 84991     | 60 TEATIME FAIRY CAKE CASES         |               54028 |      27041.21
+ 22197     | SMALL POPCORN HOLDER                |               48561 |      42699.89
+ 21212     | PACK OF 72 RETROSPOT CAKE CASES     |               48156 |      27770.72
+ 21212     | PACK OF 72 RETRO SPOT CAKE CASES    |               46728 |      24054.43
+ 15036     | ASSORTED COLOURS SILK FAN           |               44272 |      32967.03
+ 22492     | MINI PAINT SET VINTAGE              |               42286 |      27056.19
+ 84755     | COLOUR GLASS T-LIGHT HOLDER HANGING |               40439 |      25205.13
+ 21213     | PACK OF 72 SKULL CAKE CASES         |               40263 |      21390.76
+ 22178     | VICTORIAN GLASS HANGING T-LIGHT     |               40081 |      52382.82
+ 22616     | PACK OF 12 LONDON TISSUES           |               39147 |      12460.16
+ 84568     | GIRLS ALPHABET IRON ON PATCHES      |               37066 |       7788.67
+ 85099F    | JUMBO BAG STRAWBERRY                |               36860 |      67985.77
+(20 wierszy)
+
+ StockCode |             Description             | total_quantity_sold | total_revenue 
+-----------+-------------------------------------+---------------------+---------------
+ 22423     | REGENCY CAKESTAND 3 TIER            |               26493 |     330590.32
+ 85123A    | WHITE HANGING HEART T-LIGHT HOLDER  |               94142 |     257546.20
+ 23843     | PAPER CRAFT , LITTLE BIRDIE         |               80995 |     168469.60
+ 47566     | PARTY BUNTING                       |               28204 |     148318.28
+ 85099B    | JUMBO BAG RED RETROSPOT             |               77280 |     145961.83
+ 84879     | ASSORTED COLOUR BIRD ORNAMENT       |               80082 |     129324.49
+ 22086     | PAPER CHAIN KIT 50'S CHRISTMAS      |               35084 |     117760.29
+ 23166     | MEDIUM CERAMIC TOP STORAGE JAR      |               78033 |      81700.92
+ 79321     | CHILLI LIGHTS                       |               15841 |      80540.88
+ 84347     | ROTATING SILVER ANGELS T-LIGHT HLDR |               31409 |      71300.40
+ 85099F    | JUMBO BAG STRAWBERRY                |               36860 |      67985.77
+ 23084     | RABBIT NIGHT LIGHT                  |               30739 |      66870.03
+ 21137     | BLACK RECORD COVER FRAME            |               18739 |      65189.29
+ 21931     | JUMBO STORAGE BAG SUKI              |               29182 |      61537.55
+ 21621     | VINTAGE UNION JACK BUNTING          |                6900 |      60286.04
+ 22114     | HOT WATER BOTTLE TEA AND SYMPATHY   |               11677 |      59189.14
+ 85099C    | JUMBO  BAG BAROQUE BLACK WHITE      |               30640 |      59057.61
+ 22910     | PAPER CHAIN KIT VINTAGE CHRISTMAS   |               18634 |      58652.70
+ 22112     | CHOCOLATE HOT WATER BOTTLE          |               11065 |      57981.94
+ 15056N    | EDWARDIAN PARASOL NATURAL           |               11286 |      57975.45
+(20 wierszy)
+
